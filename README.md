@@ -13,15 +13,6 @@ Before this API can be used a Data Sharing Agreement must be in place. To reques
 
 If the application is successful and an API key provided by TrustMark it should be added to the `x-api-key` header.
 
-## Service charges
-Fees for commercial use of this service (Excluding VAT) are:
-    Setup fee: £1,500
-    Annual Service Charge: £4,750 (Annual increase capped at CPI +3%)
-
-Access may be revoked if the service is abused or data shared outside of any agreement.
-
-If your model requires lodgement of work delivered it may be possible to offset some of these fees against lodgement. 
-
 ### Embedding search results in a product
 
 The following text must be presented alongside the search results with the TrustMark logo presented.
@@ -31,7 +22,6 @@ The following text must be presented alongside the search results with the Trust
 _A TrustMark Logo variant that is most suited to your use case will be provided_
 
 >TrustMark is the only UK Government-Endorsed Quality Scheme for home improvements carried out in and around the home. We are passionate about quality and assurance and what that means for homeowners and our Registered Businesses.
-
 
 
 ## Response Codes
